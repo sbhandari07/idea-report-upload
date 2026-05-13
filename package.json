@@ -1,5 +1,5 @@
 {
-  "name": "report-upload",
+  "name": "idea-report-upload",
   "version": "0.1.0",
   "private": true,
   "scripts": {
@@ -7,14 +7,34 @@
     "build": "vue-cli-service build"
   },
   "dependencies": {
+    "@coders-tm/vue-number-format": "^2.20.0",
+    "@fortawesome/fontawesome-free": "^6.2.0",
+    "@vue/composition-api": "^1.7.1",
+    "ag-grid-enterprise": "^29.2.0",
+    "ag-grid-vue": "^29.2.0",
+    "axios": "^0.21.4",
+    "bootstrap-vue": "^2.21.2",
     "core-js": "^3.6.5",
+    "dhtmlx-gantt": "^9.0.1",
+    "jquery": "^3.6.0",
+    "jszip": "^3.7.1",
+    "jszip-utils": "^0.1.0",
+    "moment": "^2.29.1",
     "vue": "^2.6.11",
+    "vue-currency-input": "^2.5.1",
+    "vue-flatpickr-component": "^8.1.6",
+    "vue-html2pdf": "^1.8.0",
     "vue-router": "^3.2.0",
+    "vue-select": "^3.16.0",
+    "vuelidate": "^0.7.6",
     "vuex": "^3.4.0"
   },
   "devDependencies": {
     "@vue/cli-plugin-babel": "^4.5.0",
     "@vue/cli-service": "^4.5.0",
-    "vue-template-compiler": "^2.6.11"
+    "sass": "^1.59.3",
+    "sass-loader": "^10.4.1",
+    "vue-template-compiler": "^2.6.11",
+    "webpack": "^4.0.0"
   }
 }

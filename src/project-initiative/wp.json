@@ -1,0 +1,659 @@
+[
+    {
+        "wp_title": "Developing Farm Performance Framework",
+        "wp_desc": "This work package focuses on designing a comprehensive framework to evaluate farm performance in Qatar by integrating sustainability, resilience, and resource nexus dimensions. The framework will be built around the development of three specialized indices: the Farm Sustainability Index (FSI), which will measure the environmental, economic, and social sustainability of farming operations; the Farm Resilience Index (FRI), which will assess the ability of farms to adapt to climate variability, market shifts, and resource constraints; and the Farm Nexus Index (FNI), which will capture the interconnections across the water, energy, and food nexus to highlight trade-offs and synergies in resource use. These three indices will then be combined into a single composite indicator—the Qatar Farm Index (QFI)—which provides a holistic measure of farm performance tailored to the country’s unique agricultural context. By offering evidence-based insights, the QFI will serve as a valuable benchmarking and monitoring instrument to guide sustainable agricultural practices, inform investment priorities, and support policy development in line with Qatar’s food security and sustainability objectives.",
+        "wp_leader": "Sa'd Shannak",
+        "wp_start_dt": "2025-09-01",
+        "wp_end_dt": "2027-09-01",
+        "collObjective": [
+            {
+                "objective_wp": "Comprehensive data collection: Establish a systematic framework to collect and harmonize farm-level data across economic, environmental, social, and resource-use dimensions, ensuring a robust evidence base for performance assessment."
+            },
+            {
+                "objective_wp": "Development of the Farm Sustainability Index (FSI): Create a composite indicator that benchmarks farms’ long-term sustainability performance, capturing efficiency in water, energy, nutrient use, and broader environmental and socio-economic impacts."
+            },
+            {
+                "objective_wp": "Development of the Farm Resilience Index (FRI): Design a metric to evaluate farms’ capacity to withstand and adapt to shocks and stresses (e.g., climate variability, market fluctuations, resource scarcity), supporting resilience-oriented planning."
+            },
+            {
+                "objective_wp": "Development of the Farm Nexus Index (FNI): Build an integrated index to quantify trade-offs and synergies across water, energy, and food interactions at the farm level, promoting balanced and efficient resource management."
+            }
+        ],
+        "wp_team_member": [
+            {
+                "wp_member": {
+                    "Title": "Dr. Sa’d Abdel-Halim Shannak",
+                    "Id": 122,
+                    "Email": "sshannak@hbku.edu.qa"
+                },
+                "wp_role": "Work Package Leader",
+                "wp_time_allocation": "10"
+            },
+            {
+                "wp_member": {
+                    "Title": "Abdellah Islam Kafi",
+                    "Id": 141,
+                    "Email": "akafi@hbku.edu.qa"
+                },
+                "wp_role": "RA",
+                "wp_time_allocation": "60"
+            },
+            {
+                "wp_member": {
+                    "Title": "Noora S. Al-Jaidah",
+                    "Id": 38,
+                    "Email": "naljaidah@hbku.edu.qa"
+                },
+                "wp_role": "RA",
+                "wp_time_allocation": "50"
+            }
+        ],
+        "wp_task_breakdown": [
+            {
+                "wp_task_name": "Development of Farm Sustainability Index (FSI)",
+                "wp_task_leader": "Sa'd Shannak",
+                "wp_del_desc": "A composite index assessing environmental, economic, and social dimensions of farm sustainability",
+                "wp_expected_dt": "2025-12-31"
+            },
+            {
+                "wp_task_name": "Development of Farm Resilience Index (FRI)",
+                "wp_task_leader": "Sa'd Shannak",
+                "wp_del_desc": "A resilience-based index evaluating adaptability to climate variability, market shocks, and resource constraints",
+                "wp_expected_dt": "2025-12-31"
+            },
+            {
+                "wp_task_name": "Development of Farm Nexus Index (FNI)",
+                "wp_task_leader": "Sa'd Shannak",
+                "wp_del_desc": "An integrated nexus index capturing trade-offs and synergies across water, energy, and food resources",
+                "wp_expected_dt": "2026-06-30"
+            },
+            {
+                "wp_task_name": " Strategic Indicator Selection and Weighting for the Qatari Context",
+                "wp_task_leader": "Sa'd Shannak",
+                "wp_del_desc": "A formalized framework identifying and prioritizing sub-indices, including the Farm Sustainability Index (FSI), Resilience Index (FRI), and National Security Index (FNI). The deliverable is a validated matrix of weighted metrics and performance benchmarks tailored to Qatar’s hyper-arid environment and national food security priorities. ",
+                "wp_expected_dt": "2026-12-31"
+            },
+            {
+                "wp_task_name": "Application",
+                "wp_task_leader": "Abdellah Islam and Sa'd Shannak",
+                "wp_del_desc": "Development of an application that helps policymakers assess farm performance using the studied indices.",
+                "wp_expected_dt": "2027-12-31"
+            },
+            {
+                "wp_task_name": "Fuzzy-Logic Integration for Farm Performance Index (FPI) Synthesis",
+                "wp_task_leader": "Abdellah Islam",
+                "wp_del_desc": "Development of a Mamdani or Sugeno-type Fuzzy Inference System (FIS) to aggregate multi-dimensional indexes (FNI,FRi,FSI) into a consolidated index. This task involves defining membership functions and linguistic rules to handle the inherent uncertainties of agricultural data, ensuring a robust, non-linear evaluation of Capacity Efficiency across diverse production scales",
+                "wp_expected_dt": "2026-12-31"
+            },
+            {
+                "wp_task_name": "Field Implementation & Indicator Validation Survey",
+                "wp_task_leader": "Noora Al Jaidah",
+                "wp_del_desc": "Execution of field surveys across Qatar’s agricultural archetypes to operationalize sustainability indicators. Includes primary data collection on resource use and technology readiness, resulting in a statistical performance report that validates theoretical benchmarks against real-world operational constraints to guide digital solution integration.",
+                "wp_expected_dt": "2027-12-31"
+            },
+            {
+                "wp_task_name": "Workshop",
+                "wp_task_leader": "Noora Al Jaidah",
+                "wp_del_desc": "Facilitate a structured session to disseminate the work package outputs. This platform will translate technical findings into actionable policy insights and capture multi-sectoral feedback to align digital solutions with national food security objectives.",
+                "wp_expected_dt": "2027-12-31"
+            },
+            {
+                "wp_task_name": "Global Benchmarking & Literature Synthesis of CEA Policy",
+                "wp_task_leader": "Noora Al Jaidah",
+                "wp_del_desc": "A comprehensive literature survey and meta-analysis of global best practices in Controlled Environment Agriculture (CEA) policy. This task focuses on identifying successful \"Science-to-Policy\" (STP) frameworks in other arid regions to establish a baseline for Qatar’s national food security benchmarks.",
+                "wp_expected_dt": "2027-12-31"
+            },
+            {
+                "wp_task_name": "Socio-Technical Data Analysis & Stakeholder Mapping",
+                "wp_task_leader": "Noora Al Jaidah",
+                "wp_del_desc": "Systematic analysis of multi-sectoral data collected from preliminary surveys and interviews. This task involves mapping stakeholder interests across government, academia, and industry to identify potential barriers to the adoption of digital solutions, ensuring the final policy roadmap is inclusive and data-driven.",
+                "wp_expected_dt": "2027-12-31"
+            }
+        ],
+        "wp_dependencies": "WP1 is foundational, producing the FSI, FRI, FNI, and Qatar Farm Index. These outputs are essential for:\n•\tWP2: Links FSI to energy and water optimization tools.\n•\tWP3: Uses FRI and Qatar Farm Index for local and import resilience analysis.\n•\tWP4: Integrates all indices to manage synergies and trade-offs.\n",
+        "wp_del_breakdown": [
+            {
+                "wp_del_name": "Data Acquisition & Stakeholder Mapping Report",
+                "wp_del_type": "Report",
+                "wp_del_description": "Identification of data sources and mapping of environmental, economic, and social indicators for Qatari farms.",
+                "wp_del_ed": "2026-06-30",
+                "wp_del_rp": "Noora Al Jaidah"
+            },
+            {
+                "wp_del_name": "FSI, FRI, and FNI Methodological Framework",
+                "wp_del_type": "Report",
+                "wp_del_description": "Documentation of the mathematical formulations for the Sustainability, Resilience, and Nexus indices.",
+                "wp_del_ed": "2026-09-30",
+                "wp_del_rp": "Sa'd Shannak"
+            },
+            {
+                "wp_del_name": "Qatar Farm Index (QFI) Composite Model",
+                "wp_del_type": "Software",
+                "wp_del_description": "Development of an index linking water, energy, and food resource interactions at the farm level",
+                "wp_del_ed": "2026-03-31",
+                "wp_del_rp": "Sa’d Shannak and Abdellah Kafi"
+            },
+            {
+                "wp_del_name": "Farm Benchmarking & Baseline Assessment",
+                "wp_del_type": "Report",
+                "wp_del_description": "Initial evaluation of representative Qatari farms using the QFI to establish national performance baselines.",
+                "wp_del_ed": "2026-09-30",
+                "wp_del_rp": "Sa'd Shannak and Noora Al Jaidah"
+            },
+            {
+                "wp_del_name": "QFI Validation & Policy Recommendation Brief",
+                "wp_del_type": "Report",
+                "wp_del_description": "Validation of index sensitivity and a summary of evidence-based insights to guide national investment and policy.",
+                "wp_del_ed": "2026-12-31",
+                "wp_del_rp": "Sa’d Shannak & Noora Aljaidah"
+            },
+            {
+                "wp_del_name": "Frm-Level Performance & Indicator Validation Report",
+                "wp_del_type": "Report",
+                "wp_del_description": "A comprehensive analysis of primary survey data from Qatari farms validating the developed sustainability indicators. It includes a statistical breakdown of resource efficiency, technology readiness levels, and an empirical baseline report used to calibrate digital twin models and policy recommendations.",
+                "wp_del_ed": "2027-12-31",
+                "wp_del_rp": "Noora Al Jaidah"
+            },
+            {
+                "wp_del_name": "Global CEA Policy Synthesis Report",
+                "wp_del_type": "Report",
+                "wp_del_description": "A comprehensive meta-analysis of international policy frameworks for CEA in arid climates, providing a benchmarking baseline for Qatar’s Science-to-Policy (STP) transition.",
+                "wp_del_ed": "2027-12-31",
+                "wp_del_rp": "Noora `al Jaidah"
+            },
+            {
+                "wp_del_name": "Stakeholder Interaction & Data Analysis Dossier",
+                "wp_del_type": "Report",
+                "wp_del_description": "A structured dossier containing mapped stakeholder interests, survey analysis, and identified adoption barriers for digital agricultural solutions in the Qatari market.",
+                "wp_del_ed": "2027-12-31",
+                "wp_del_rp": "Noora Al Jaidah"
+            }
+        ],
+        "wp_collKPI": [
+            {
+                "wp_kpi": "Completion of FSI, FRI, FNI, and Qatar Farm Index development",
+                "wp_target": "1",
+                "wp_target_dt": "2026-12-31"
+            },
+            {
+                "wp_kpi": "Accuracy and validation of indices against historical farm performance data (≥70% correlation)",
+                "wp_target": "2",
+                "wp_target_dt": "2026-12-31"
+            },
+            {
+                "wp_kpi": "Stakeholder review and approval of indices by QEERI and relevant partners",
+                "wp_target": "3",
+                "wp_target_dt": "2026-12-31"
+            },
+            {
+                "wp_kpi": "Documentation of methodology, assumptions, and data sources for reproducibility",
+                "wp_target": "4",
+                "wp_target_dt": "2026-06-30"
+            }
+        ],
+        "wp_no": 1
+    },
+    {
+        "wp_title": "Greenhouse Design and Operation ",
+        "wp_desc": "WP2: Core Methodology and System ArchitectureWP2 focuses on the design and deployment of an integrated Controlled Environment Agriculture (CEA) architecture, optimizing water and energy as primary decision variables. By utilizing Capacity Efficiency scores from WP1 as a functional constraint, the methodology ensures that resource conservation remains compatible with the broader farm index. The system architecture integrates Model Predictive Control (MPC), Fuzzy Logic, and Artificial Intelligence (AI) to govern the highly sensitive variables inherent in intensive CEA operations. These algorithms autonomously predict and regulate crop yield, water demand, and energy consumption by managing the complex greenhouse microclimate via real-time sensor feedback. A central feature is the closed-loop $CO_2$ fertilization protocol, which models the synergistic effects of enriched carbon dioxide on photosynthetic efficiency to maximize biomass, while dynamically balancing the high cooling and ventilation demands specific to arid-zone CEA.Operational Implementation and Decision-Support ToolsBeyond the core control logic, the package delivers a specialized operational suite designed for the high-precision requirements of commercial CEA facility management. This includes:Input Valuation & Resource Optimization: A precision tool enabling operators to value agricultural inputs (nutrients, $CO_2$, water) against real-time biomass outcomes, ensuring every resource unit is mapped to peak plant performance.Operational Enterprise Resource Planning (ERP): An integrated module tailored for CEA productivity metrics and Operational Expenditure (OPEX) tracking. This allows for data-driven pricing strategies that align market costs with the actual resource intensity of climate-controlled production.Scenario Analysis & Performance Monitoring: Simulation of diverse environmental stress tests and resource allocation strategies. This provides actionable intelligence to reduce water footprints and energy overheads, enhancing the commercial competitiveness and total factor productivity of Qatar's protected agriculture sector.",
+        "wp_leader": "Dr. Farhat Mahmood",
+        "wp_start_dt": "2027-01-01",
+        "wp_end_dt": "2027-12-31",
+        "collObjective": [
+            {
+                "objective_wp": "To develop a Greenhouse Design and Operational Intelligence system integrated with the Qatar Farm Index (QFI). This system utilizes agentic AI models and advanced machine learning applications to autonomously assess structural configurations and optimize design for arid environments. By leveraging real-time data streams across the water-energy-food nexus, the platform will actively manage daily greenhouse operations—using autonomous agents to orchestrate water, energy, and nutrient deployment—thereby maximizing yield stability, resource efficiency, and long-term sustainability."
+            }
+        ],
+        "wp_team_member": [
+            {
+                "wp_member": {
+                    "Title": "Raka Jovanovic",
+                    "Id": 50,
+                    "Email": "rjovanovic@hbku.edu.qa"
+                },
+                "wp_role": "PI",
+                "wp_time_allocation": "20"
+            },
+            {
+                "wp_member": {
+                    "Title": "Dr. Farhat Mahmood",
+                    "Id": 1004,
+                    "Email": "famahmood@hbku.edu.qa"
+                },
+                "wp_role": "Work Package Leader",
+                "wp_time_allocation": "50"
+            },
+            {
+                "wp_member": {
+                    "Title": "Abdellah Islam Kafi",
+                    "Id": 141,
+                    "Email": "akafi@hbku.edu.qa"
+                },
+                "wp_role": "RA",
+                "wp_time_allocation": "40"
+            },
+            {
+                "wp_member": {
+                    "Title": "Dr. Sa’d Abdel-Halim Shannak",
+                    "Id": 122,
+                    "Email": "sshannak@hbku.edu.qa"
+                },
+                "wp_role": "PI",
+                "wp_time_allocation": "10"
+            },
+            {
+                "wp_member": {
+                    "Title": "Ikhlas Ghiat"
+                },
+                "wp_role": "Post Doc",
+                "wp_time_allocation": "20"
+            }
+        ],
+        "wp_task_breakdown": [
+            {
+                "wp_task_name": "Greenhouse Structural Engineering & Hardware Specifications",
+                "wp_task_leader": "Farhat ",
+                "wp_del_desc": "Technical definition of greenhouse structural requirements tailored to arid climates. This includes the selection of high-performance glazing materials, structural load-bearing specifications, and the design of advanced cooling and ventilation hardware. The deliverable provides the physical blueprint required to maintain structural integrity and thermal resistance against extreme ambient conditions in Qatar.",
+                "wp_expected_dt": "2027-03-31"
+            },
+            {
+                "wp_task_name": " AI-Driven Predictive Modeling & MPC Architecture",
+                "wp_task_leader": "Raka ",
+                "wp_del_desc": "Development of a robust Model Predictive Control (MPC) framework and AI-based predictive models. This module will simulate and forecast the complex dynamics of the greenhouse microclimate to determine optimal set-points for Water, Energy, and Nutrient (WEN) fluxes based on real-time environmental telemetry. ",
+                "wp_expected_dt": "2027-06-30"
+            },
+            {
+                "wp_task_name": "Resource Optimization & Yield Stability Validation",
+                "wp_task_leader": "Sa'd",
+                "wp_del_desc": "Implementation of the optimization module within a pilot-scale Controlled Environment Agriculture (CEA) facility. This task focuses on fine-tuning the WEN dosing algorithms to maximize biomass accumulation and yield stability while ensuring peak Capacity Efficiency and resource conservation",
+                "wp_expected_dt": "2027-09-30"
+            },
+            {
+                "wp_task_name": "Integrated AI-MPC Framework Development & Validation",
+                "wp_task_leader": "Abdellah Islam Kafi",
+                "wp_del_desc": "Engineering and validation of an Integrated Artificial Intelligence and Model Predictive Control (AI-MPC) framework. This task focuses on the back-end algorithmic architecture, including the training of predictive models for climate optimization, resource allocation logic, and the rigorous validation of control loops against baseline agricultural performance data to ensure system stability and precision.",
+                "wp_expected_dt": "2027-11-30"
+            },
+            {
+                "wp_task_name": "Optimization of CO2 Fertilization & Gas-Exchange Protocols",
+                "wp_task_leader": "Ikhlas",
+                "wp_del_desc": "A technical report and control module defining the dynamic set-points for CO2 enrichment. This includes the integration of photosynthetic response curves into the MPC framework to maximize water-use efficiency and biomass accumulation within the greenhouse microclimate.",
+                "wp_expected_dt": "2027-12-31"
+            },
+            {
+                "wp_task_name": "Dashboard ",
+                "wp_task_leader": "Farhat",
+                "wp_del_desc": "Development of a dashboard for optimizing  energy and water performance ",
+                "wp_expected_dt": "2027-12-31"
+            },
+            {
+                "wp_task_name": "Real-Time Farm Intelligence Dashboard Deployment",
+                "wp_task_leader": "Abdellah Islam Kafi",
+                "wp_del_desc": "Design and deployment of a multi-parameter real-time dashboard for farm management. This digital solution serves as the user interface for the AI-MPC framework, enabling managers to monitor live equipment health, nutrient concentrations, and energy consumption. The system includes an automated alert module for anomaly detection and resource threshold breaches to facilitate rapid operational decision-making.",
+                "wp_expected_dt": "2027-12-31"
+            },
+            {
+                "wp_task_name": "Environmental Control Logic & Operational KPI Framework",
+                "wp_task_leader": "Farhat",
+                "wp_del_desc": "Development of a comprehensive environmental control matrix and operational Key Performance Indicators (KPIs). This task establishes the dynamic setpoints for $CO_{2}$ enrichment, relative humidity, and supplemental lighting spectra. The resulting framework defines the optimal growth conditions and energy-efficiency thresholds required to drive the AI-MPC control logic and maximize resource-use efficiency.",
+                "wp_expected_dt": "2027-12-31"
+            }
+        ],
+        "wp_dependencies": "WP2 relies directly on outputs from WP1, as the Farm Sustainability Index (FSI) provides the essential baseline metrics for energy and water performance optimization. Specifically: FSI from WP1: Serves as the key input to link farm sustainability with optimization models, enabling AI and MPC algorithms to target efficiency improvements. Data Platform & Real-Time Streams (WP1): Necessary for integrating real-time farm data into the tool for accurate modeling and scenario analysis. Last but not least, the optimizer in WP 2 links directly to the FSI where the index as the FSI score improves as the farm is optimized. Additionally, this WP is dependent on the Agrico KTP for empirical operational data and nutrient flow baselines. The success of the \"Operational Optimization\" hinges on real-time data streams from WP1, ensuring that the AI models are calibrated to actual greenhouse conditions in Qatar’s climate rather than generic theoretical models.",
+        "wp_del_breakdown": [
+            {
+                "wp_del_name": "Greenhouse Technical Specification & Structural Design Dossier",
+                "wp_del_type": "Report",
+                "wp_del_description": "A comprehensive technical package detailing structural material selection, glazing specifications for high solar radiation, and mechanical cooling system designs. This document establishes the hardware baseline required for thermal stability and structural resilience in Qatar’s arid climate.",
+                "wp_del_ed": "2027-12-31",
+                "wp_del_rp": "Farhat"
+            },
+            {
+                "wp_del_name": " Agrico Operational Optimizer",
+                "wp_del_type": "Software",
+                "wp_del_description": " The customized operational software module for Agrico’s farm performance.",
+                "wp_del_ed": "2027-06-30",
+                "wp_del_rp": "Raka"
+            },
+            {
+                "wp_del_name": " MPC Climate Control System",
+                "wp_del_type": "Software",
+                "wp_del_description": " Predictive control logic for automated greenhouse cooling and ventilation based on environmental variables. ",
+                "wp_del_ed": "2027-09-30",
+                "wp_del_rp": "Farhat"
+            },
+            {
+                "wp_del_name": "Live Farm Insights Dashboard ",
+                "wp_del_type": "Technology",
+                "wp_del_description": "A user interface for operational staff to manage day-to-day resource flows and sustainability scores. ",
+                "wp_del_ed": "2027-11-30",
+                "wp_del_rp": "Sa'd and Abdellah"
+            },
+            {
+                "wp_del_name": "Integrated Artificial Intelligence and Model Predictive Control (AI-MPC) framework",
+                "wp_del_type": "Report",
+                "wp_del_description": "This deliverable focuses on the back-end algorithmic architecture, including the training of predictive models for climate optimization, resource allocation logic, and the rigorous validation of control loops against baseline agricultural performance data to ensure system stability and precision",
+                "wp_del_ed": "2027-12-31",
+                "wp_del_rp": "Abdellah Islam Kafi"
+            },
+            {
+                "wp_del_name": "Environmental Control Matrix & Operational KPI Framework",
+                "wp_del_type": "Report",
+                "wp_del_description": "A detailed framework of dynamic environmental setpoints ($CO_2$, humidity, lighting) and efficiency benchmarks. This protocol serves as the operational logic for the AI-MPC system, ensuring biological optimization and resource-use efficiency across various crop cycles.",
+                "wp_del_ed": "2027-12-31",
+                "wp_del_rp": "Farhat"
+            }
+        ],
+        "wp_collKPI": [
+            {
+                "wp_kpi": "Operational Efficiency: Documented 10% reduction in nutrient consumption and 20% improvement in energy-to-yield ratio ",
+                "wp_target": "1",
+                "wp_target_dt": "2027-03-31"
+            },
+            {
+                "wp_kpi": "Automatic reliability: Greenhouse control systems maintain environmental setpoints within ±5% deviation for 95% of operational hours. ",
+                "wp_target": "2",
+                "wp_target_dt": "2027-06-30"
+            },
+            {
+                "wp_kpi": "User adoption and feedback: 100% of pilot greenhouse staff can successfully navigate and interpret the operational dashboard for daily decision-making.",
+                "wp_target": "3",
+                "wp_target_dt": "2027-09-30"
+            },
+            {
+                "wp_kpi": " National QFI Uplift:  Demonstrable improvement in the QFI scores of pilot greenhouses following the implementation of optimization recommendations.",
+                "wp_target": "4",
+                "wp_target_dt": "2027-11-30"
+            }
+        ],
+        "wp_no": 2
+    },
+    {
+        "wp_title": "Food supply chain resilience modeling",
+        "wp_desc": "The objective of this work package is to develop, implement, and validate an Agent-Based Modeling (ABM) framework that explicitly links Qatar’s domestic food production system with its international food import network, enabling dynamic risk modeling, scenario analysis, and policy stress-testing under climate and geopolitical disruptions. The proposed framework captures heterogeneous agent behaviors, adaptive decision-making, and feedback mechanisms across production, trade, logistics, and governance layers. Climate risks (e.g., heat stress, water scarcity, yield variability) and geopolitical risks (e.g., export bans, sanctions, conflicts, logistics disruptions) are modeled as time-varying and event-based shocks, allowing assessment of compound and cascading risks affecting food availability and import reliability. The ABM serves as a decision-support tool for policymakers, enabling evaluation of alternative import strategies, domestic production investments, diversification policies, and resilience-enhancing interventions aligned with Qatar’s national food security objectives.",
+        "wp_leader": "Sarah Namany ",
+        "wp_start_dt": "2028-01-01",
+        "wp_end_dt": "2028-06-30",
+        "collObjective": [
+            {
+                "objective_wp": "Develop an integrated ABM linking domestic food production and international import systems in Qatar."
+            },
+            {
+                "objective_wp": "Model climate and geopolitical risks affecting food supply chains and exporting countries dynamically using historical data and news. "
+            },
+            {
+                "objective_wp": " Design scenario-based stress-testing of food import resilience under single and compound disruptions for multiple food groups"
+            },
+            {
+                "objective_wp": "Generate policy-relevant indicators to support robust and diversified import system design."
+            },
+            {
+                "objective_wp": "Determine the optimal balance between centralized industrial hubs and decentralized urban production to maximize Qatar’s food supply resilience against systemic disruptions."
+            }
+        ],
+        "wp_team_member": [
+            {
+                "wp_member": {
+                    "Title": "Sarah Namany"
+                },
+                "wp_role": "Work Package Leader",
+                "wp_time_allocation": "10"
+            },
+            {
+                "wp_member": {
+                    "Title": "Dr. Sa’d Abdel-Halim Shannak",
+                    "Id": 122,
+                    "Email": "sshannak@hbku.edu.qa"
+                },
+                "wp_role": "PI",
+                "wp_time_allocation": "10"
+            }
+        ],
+        "wp_task_breakdown": [
+            {
+                "wp_task_name": "Conceptual Design of Integrated ABM Architecture",
+                "wp_task_leader": "Sarah Namany",
+                "wp_del_desc": "Develop the conceptual model linking domestic production agents, import agents, exporting countries, logistics, and policy actors",
+                "wp_expected_dt": "2027-03-31"
+            },
+            {
+                "wp_task_name": "Climate Risk Module Development",
+                "wp_task_leader": "Sa'd",
+                "wp_del_desc": "Formulate climate-driven shocks affecting production yields, water availability, and supply reliability",
+                "wp_expected_dt": "2027-06-30"
+            },
+            {
+                "wp_task_name": "Geopolitical Risk Modeling and Country Risk Profiles",
+                "wp_task_leader": "Sarah",
+                "wp_del_desc": "Develop time-varying geopolitical risk profiles for exporting countries capturing conflict, sanctions, trade restrictions, and logistics disruptions",
+                "wp_expected_dt": "2027-12-31"
+            },
+            {
+                "wp_task_name": "Scenario Design and Policy Intervention Modeling",
+                "wp_task_leader": "Sarah Namany",
+                "wp_del_desc": "Define baseline, climate stress, geopolitical disruption, compound risk, and policy intervention scenarios",
+                "wp_expected_dt": "2027-11-30"
+            },
+            {
+                "wp_task_name": "Model Calibration, Simulation, and Validation",
+                "wp_task_leader": "Sarah Namany",
+                "wp_del_desc": "Calibrate model parameters and validate system behavior through multi-run simulations and sensitivity analysis",
+                "wp_expected_dt": "2027-09-30"
+            },
+            {
+                "wp_task_name": "Hybrid Resilience Modeling: Centralized vs. Decentralized Production Analysis",
+                "wp_task_leader": "Sarah",
+                "wp_del_desc": "A comparative resilience assessment and spatial optimization model. This task analyzes the trade-offs between centralized industrial CEA hubs (focusing on economies of scale and capacity efficiency) and decentralized urban plant factories (focusing on distributed risk and reduced food miles). The deliverable is a Science-to-Policy (STP) Roadmap that defines the optimal ratio of centralized to decentralized production required to maintain food supply continuity during high-impact geopolitical or climate disruptions.",
+                "wp_expected_dt": "2027-12-31"
+            }
+        ],
+        "wp_dependencies": "Outputs from WP 1 would be combined with an integrated system developing a unified framework for the EWF nexus study. The Farm Indices (WP1) would be inputs to the study that make WP2 a multi-objectives optimization model which captures the overall trade-offs among different resources and technologies.  The outputs of WP2 will be as an input to WP3 (importers) a and help decision-making policy makers to analyze the trade-offs across energy, water, and food systems.",
+        "wp_del_breakdown": [
+            {
+                "wp_del_name": "Integrated ABM Architecture",
+                "wp_del_type": "Report",
+                "wp_del_description": "Conceptual and computational design of the linked production–import ABM",
+                "wp_del_ed": "2028-03-31",
+                "wp_del_rp": "Sarah Namany"
+            },
+            {
+                "wp_del_name": "Climate and Geopolitical Risk Modules",
+                "wp_del_type": "Data",
+                "wp_del_description": "Implemented risk modules capturing stochastic and event-based disruptions",
+                "wp_del_ed": "2028-04-30",
+                "wp_del_rp": "Sa'd"
+            },
+            {
+                "wp_del_name": "Scenario-Based Simulation Results",
+                "wp_del_type": "Data",
+                "wp_del_description": "Comparative analysis of food system resilience across scenarios",
+                "wp_del_ed": "2028-05-31",
+                "wp_del_rp": "Sarah Namany"
+            },
+            {
+                "wp_del_name": "Policy-Relevant Risk and Resilience Indicators",
+                "wp_del_type": "Report",
+                "wp_del_description": "Quantitative indicators supporting robust import system design",
+                "wp_del_ed": "2028-05-31",
+                "wp_del_rp": "Sarah Namany"
+            }
+        ],
+        "wp_collKPI": [
+            {
+                "wp_kpi": "Development of integrated production–import ABM",
+                "wp_target": "1",
+                "wp_target_dt": "2028-03-31"
+            },
+            {
+                "wp_kpi": "Implementation of climate and geopolitical risk modules",
+                "wp_target": "2",
+                "wp_target_dt": "2028-04-30"
+            },
+            {
+                "wp_kpi": "Successful simulation of compound disruption scenarios",
+                "wp_target": "3",
+                "wp_target_dt": "2028-05-31"
+            },
+            {
+                "wp_kpi": "Generation of actionable policy indicators for import resilience",
+                "wp_target": "4",
+                "wp_target_dt": "2028-05-31"
+            }
+        ],
+        "wp_no": 3
+    },
+    {
+        "wp_title": "Plant Factory Design and Operation",
+        "wp_desc": "This work package develops and validates a modular, AI-enabled indoor plant factory at QEERI, serving as a scalable platform for resource-efficient food production. The system combines advanced structural design and operational automation with high-tech plant health monitoring. By integrating hydroponic cultivation with real-time AI-based computer vision, the factory proactively detects crop diseases and physiological stress before visual symptoms escalate. The platform addresses Qatar’s food security by introducing a decentralized model that optimizes lighting, nutrients, and humidity while ensuring high-yield stability through automated health audits.",
+        "wp_leader": "Sa'd Shannak",
+        "wp_start_dt": "2027-07-01",
+        "wp_end_dt": "2028-12-31",
+        "collObjective": [
+            {
+                "objective_wp": "Design, assemble, and install a modular, AI automated hydroponic system at QEERI as a functional demonstrator."
+            },
+            {
+                "objective_wp": "  Integrate high-resolution imaging and AI algorithms to automate plant health status monitoring, including early-stage disease detection and growth rate tracking."
+            },
+            {
+                "objective_wp": " Utilize IoT and AI for real-time control of the \"Indoor Climate-Nexus\" (Water, Energy, Nutrients, and CO2)."
+            },
+            {
+                "objective_wp": "Conduct engagement workshops and validate the factory’s efficiency metrics (yield vs. resource input). "
+            }
+        ],
+        "wp_team_member": [
+            {
+                "wp_member": {
+                    "Title": "lkhlas Ghiat"
+                },
+                "wp_role": "Post Doc",
+                "wp_time_allocation": "10"
+            },
+            {
+                "wp_member": {
+                    "Title": "Esmat Zaidan"
+                },
+                "wp_role": "PI",
+                "wp_time_allocation": "10"
+            },
+            {
+                "wp_member": {
+                    "Title": "Dr. Sa’d Abdel-Halim Shannak",
+                    "Id": 122,
+                    "Email": "sshannak@hbku.edu.qa"
+                },
+                "wp_role": "Work Package Leader",
+                "wp_time_allocation": "10"
+            },
+            {
+                "wp_member": {
+                    "Title": "Noora S. Al-Jaidah",
+                    "Id": 38,
+                    "Email": "naljaidah@hbku.edu.qa"
+                },
+                "wp_role": "RA",
+                "wp_time_allocation": "30"
+            }
+        ],
+        "wp_task_breakdown": [
+            {
+                "wp_task_name": "Geospatial Site Selection & Building Integration Analysis",
+                "wp_task_leader": "Sa'd Shannak",
+                "wp_del_desc": "A comprehensive site feasibility report identifying optimal lab locations in QEERI. This task includes evaluating structural building requirements, HVAC thermal load integration, and connectivity to existing utility grids to ensure the plant factory aligns with urban planning and \"Science-to-Policy\" (STP) goals.",
+                "wp_expected_dt": "2027-03-31"
+            },
+            {
+                "wp_task_name": " Factory Design & Assembly",
+                "wp_task_leader": "Sa'd",
+                "wp_del_desc": "Design and installation of the modular plant factory structure and operational hardware (LEDs, plumbing). ",
+                "wp_expected_dt": "2027-05-31"
+            },
+            {
+                "wp_task_name": "AI Health & IoT Integration ",
+                "wp_task_leader": "Ikhlas",
+                "wp_del_desc": "  Deployment of AI-vision cameras and health monitoring software to detect disease and nutrient deficiencies.",
+                "wp_expected_dt": "2028-08-31"
+            },
+            {
+                "wp_task_name": "Operational Optimization and Systems Analysis  ",
+                "wp_task_leader": "Ikhlas",
+                "wp_del_desc": " implementation of MPC algorithms for daily climate and nutrient management based on health feedback",
+                "wp_expected_dt": "2028-10-31"
+            },
+            {
+                "wp_task_name": "Social Validation & Behavioral Adoption Analysis  ",
+                "wp_task_leader": "Esmat and Noora",
+                "wp_del_desc": "Execution of workshops and behavioral surveys to assess the socio-economic feasibility of adopting plant factory technology in urban Qatar. Deliverables include a stakeholder engagement report and a behavioral adoption guide for urban food systems. ",
+                "wp_expected_dt": "2028-12-31"
+            },
+            {
+                "wp_task_name": "System Validation",
+                "wp_task_leader": "Sa'd",
+                "wp_del_desc": "Final report on yield, health monitoring accuracy, and total resource efficiency.",
+                "wp_expected_dt": "2028-12-31"
+            }
+        ],
+        "wp_dependencies": "•\tAvailability of indoor laboratory space at QEERI (in kind).\n•\tAccess to existing hydroponic modules, sensors, LED lights, and computing resources (QEERI in kind).\n•\tCollaboration with Alwaha Farm for subject matter expertise and initial system design.\n•\tCoordination with CPP HBKU for community outreach and survey design.\n•\tNo critical dependencies on other work packages; this WP can operate as a standalone demonstration platform. However, outputs (e.g., resource consumption data, user adoption metrics) may feed into larger project components on food energy water nexus or policy modelling.\n",
+        "wp_del_breakdown": [
+            {
+                "wp_del_name": "Functional Plant Factory",
+                "wp_del_type": "Technology",
+                "wp_del_description": "Modular, AI automated indoor plant factory installed at QEERI",
+                "wp_del_ed": "2028-12-31",
+                "wp_del_rp": "Sa'd"
+            },
+            {
+                "wp_del_name": " AI Plant Health Monitor",
+                "wp_del_type": "Report",
+                "wp_del_description": "  Trained AI model for automated disease detection and plant health status reporting",
+                "wp_del_ed": "2028-12-31",
+                "wp_del_rp": "Ikhals Ghiat"
+            },
+            {
+                "wp_del_name": "Community Engagement Report",
+                "wp_del_type": "Report",
+                "wp_del_description": "Summary of workshops, participant numbers, survey results, behavioural insights",
+                "wp_del_ed": "2028-12-31",
+                "wp_del_rp": "Sa'd Shannak and Noora"
+            },
+            {
+                "wp_del_name": "Educational Materials and Adoption Guide",
+                "wp_del_type": "Report",
+                "wp_del_description": "Accessible manuals, video tutorials, and replication guidelines",
+                "wp_del_ed": "2028-04-30",
+                "wp_del_rp": "Noora Al Jaida"
+            },
+            {
+                "wp_del_name": " Operational Dashboard",
+                "wp_del_type": "Software",
+                "wp_del_description": " Real-time interface for monitoring environmental control and plant health alerts.",
+                "wp_del_ed": "2028-12-31",
+                "wp_del_rp": "Ikhlas and Sa'd"
+            }
+        ],
+        "wp_collKPI": [
+            {
+                "wp_kpi": " Plant factory hardware maintains 99% operational continuity during the growth cycle.",
+                "wp_target": "1",
+                "wp_target_dt": "2028-03-31"
+            },
+            {
+                "wp_kpi": " >25% water saving and > 15% nutrient saving compared to standard hydroponics.",
+                "wp_target": "2",
+                "wp_target_dt": "2028-05-31"
+            },
+            {
+                "wp_kpi": "Number of community participants engaged (workshops, open days)",
+                "wp_target": "3",
+                "wp_target_dt": "2028-08-31"
+            },
+            {
+                "wp_kpi": "≥70%  of workshop participants indicate they understand how to monitor plant health using digital tools.",
+                "wp_target": "4",
+                "wp_target_dt": "2028-10-31"
+            }
+        ],
+        "wp_no": 4
+    }
+]

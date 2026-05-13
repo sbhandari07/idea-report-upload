@@ -1,0 +1,33 @@
+<template>
+    <input ref="inputRef"  />
+</template>
+  
+<script>
+import { watch } from '@vue/composition-api'
+import { useCurrencyInput } from "vue-currency-input";
+
+export default {
+    name: "CurrencyInput",
+    props: {
+        value: Number,
+        options: Object,
+    },
+    setup(props) {
+        
+        const { inputRef, setValue } = useCurrencyInput(props.options);
+
+        watch(
+            () => props.value, // Vue 2: props.value
+            (value) => {
+                
+                setValue(value)
+            }
+        )
+
+        
+
+        return { inputRef };
+    },
+};
+</script>
+  
