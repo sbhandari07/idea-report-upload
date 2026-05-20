@@ -8,9 +8,9 @@
 
           <!-- <h3 style="margin-top: 15px">PROJECT CODE GENERATOR</h3> -->
 
-          <!-- <h3 style="margin-top: 15px">QEERI LAB PROJECTS</h3> -->
+          <h3 style="margin-top: 15px">QEERI LAB PROJECTS</h3>
 
-          <h3 style="margin-top: 15px">PROJECT PLANNING TEMPLATE</h3>
+          <!-- <h3 style="margin-top: 15px">PROJECT PLANNING TEMPLATE</h3> -->
 
           <!-- <h3 style="margin-top: 15px">AWARDED GRANT</h3> -->
 

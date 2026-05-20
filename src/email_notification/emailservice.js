@@ -30,13 +30,21 @@ async function sendLPReworkNotification(to_name, to_email, title, comments) {
 
   subject = "Lab Project Planning request is sent back for project - " + title;
 
-  var maildata = {
-    to: to_email,
-    subject: subject,
-    body: body,
-  };
+  // var maildata = {
+  //   to: to_email,
+  //   subject: subject,
+  //   body: body,
+  // };
 
-  return emailNotification.sendMail(maildata);
+  // return emailNotification.sendMail(maildata);
+
+  return dataAccess.createMailQueue({
+    To: to_email,
+    Subject: subject,
+    BodyHtml: body,
+    Category: "Lab Project Update",
+    RelatedList: "LabProject", // optional
+  });
 }
 
 async function sendForApprovalNotification(
@@ -87,13 +95,21 @@ async function sendLPApprovedNotification(to_name, to_email, title) {
     "Lab Project Planning is approved by Thematic Area Lead for project - " +
     title;
 
-  var maildata = {
-    to: to_email,
-    subject: subject,
-    body: body,
-  };
+  // var maildata = {
+  //   to: to_email,
+  //   subject: subject,
+  //   body: body,
+  // };
 
-  return emailNotification.sendMail(maildata);
+  // return emailNotification.sendMail(maildata);
+
+  return dataAccess.createMailQueue({
+    To: to_email,
+    Subject: subject,
+    BodyHtml: body,
+    Category: "Lab Project Update",
+    RelatedList: "LabProject", // optional
+  });
 }
 
 async function sendLabProjectForApprovalNotification(
@@ -121,14 +137,24 @@ async function sendLabProjectForApprovalNotification(
 
   subject = "Lab Project Planning request approval for project - " + title;
 
-  var maildata = {
-    to: to_email,
-    subject: subject,
-    body: body,
-    cc: cc_email,
-  };
+  // var maildata = {
+  //   to: to_email,
+  //   subject: subject,
+  //   body: body,
+  //   cc: cc_email,
+  // };
 
-  return emailNotification.sendMail(maildata);
+  // return emailNotification.sendMail(maildata);
+
+  return dataAccess.createMailQueue({
+    To: to_email,
+    Cc: cc_email,
+    Subject: subject,
+    BodyHtml: body,
+    Category: "Lab Project Update",
+    RelatedList: "LabProject", // optional
+    RelatedId: request_id, // optional
+  });
 }
 
 async function sendProjectForApprovalNotification(
@@ -237,7 +263,7 @@ async function sendProjectApprovedNotification(to_name, to_email, title) {
 
   // return emailNotification.sendMail(maildata);
 
-   return dataAccess.createMailQueue({
+  return dataAccess.createMailQueue({
     To: to_email,
     Subject: subject,
     BodyHtml: body,

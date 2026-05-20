@@ -3684,19 +3684,19 @@ export default {
         if (wf_details.assign_to == "bdm") {
           assign_to = 21;
           assign_name = "Fathima M. Thowfeek";
-          assign_email = "fathowfeek";
+          assign_email = "fathowfeek@hbku.edu.qa";
         }
         else if (wf_details.assign_to == "lcc") {
 
           assign_to = 6;
           assign_name = "Dr. Mohammed A. Al-Azba";
-          assign_email = "malazba";
+          assign_email = "malazba@hbku.edu.qa";
         }
         else if (wf_details.assign_to == "ed") {
 
           assign_to = 492;
           assign_name = "Dr. Tareq A. Al-Ansari";
-          assign_email = "talansari";
+          assign_email = "talansari@hbku.edu.qa";
         }
 
         var current_stage = "Approval pending - " + assign_name;
@@ -3759,7 +3759,7 @@ export default {
           var task_data = await dataAccess.createWFTask(payload);
 
           var requestorEmail =
-            this.$store.state.currentUser.email.split("@")[0];
+            this.$store.state.currentUser.email;    // .split("@")[0];
 
           var requestorName = this.$store.state.currentUser.name;
 

@@ -139,147 +139,147 @@ Vue.use(VueRouter);
 //   },
 // ];
 
-// const routes = [
-//   {
-//     path: "/lab/new",
-//     name: "New",
-//     component: LabForm,
-//   },
-//   {
-//     path: "/",
-//     name: "Project Manage",
-//     component: ManageLP,
-//   },
-//   {
-//     path: "/update/:id",
-//     name: "update",
-//     component: LabForm,
-//   },
-//   {
-//     path: "/lab/inupdate/:id",
-//     name: "lab-inupdate",
-//     component: LPSuper,
-//   },
-//   {
-//     path: "/lab/view/:id",
-//     name: "View",
-//     component: LPView,
-//   },
-//   {
-//     path: "/lab/approval/:id",
-//     name: "manage-appproval",
-//     component: LabApproval,
-//   },
-//    {
-//     path: "/lab/approvalall",
-//     name: "manage-appproval-all",
-//     component: LabApprovalList,
-//   },
-//   {
-//     path: "/lab/manage-all",
-//     name: "Lab Manage-All",
-//     component: ManageLPSub,
-//   },
-// ];
-
 const routes = [
-  // {
-  //   path: "/",
-  //   name: "Home",
-  //   component: ManageIF,
-  // },
-  // {
-  //   path: "/:msg",
-  //   name: "Home-msg",
-  //   component: ManageIF,
-  // },
-  // {
-  //   path: "/form/new",
-  //   name: "New",
-  //   component: InitiativeForm,
-  // },
-  // {
-  //   path: "/update/:id",
-  //   name: "update",
-  //   component: InitiativeForm,
-  // },
-  // {
-  //   path: "/form/view/:id",
-  //   name: "initiative-view",
-  //   component: IFPrint,
-  // },
-  // {
-  //   path: "/view/:id",
-  //   name: "manage-view",
-  //   component: OngoingPrint,
-  // },
-  // {
-  //   path: "/manage/if-all",
-  //   name: "Manage-Home",
-  //   component: ManageIFSub,
-  // },
-
   {
-    path: "/project/new",
-    name: "Project New",
-    component: ProjectIForm,
+    path: "/lab/new",
+    name: "New",
+    component: LabForm,
   },
   {
-    path: "/project/update/:id",
-    name: "project-update",
-    component: ProjectIForm,
-  },
-  // {
-  //   path: "/project/clone/:id",
-  //   name: "project-clone",
-  //   component: ProjectIForm,
-  // },
-  {
-    path: "/project/inupdate/:id",
-    name: "project-inupdate",
-    component: PFSuper,
+    path: "/",
+    name: "Project Manage",
+    component: ManageLP,
   },
   {
-    path: "/project/view/:id",
-    name: "manage-view",
-    component: PFPrint,
+    path: "/update/:id",
+    name: "update",
+    component: LabForm,
   },
   {
-    path: "/project/print/:id",
-    name: "project-print",
-    component: PFPrintV1,
+    path: "/lab/inupdate/:id",
+    name: "lab-inupdate",
+    component: LPSuper,
+  },
+  {
+    path: "/lab/view/:id",
+    name: "View",
+    component: LPView,
+  },
+  {
+    path: "/lab/approval/:id",
+    name: "manage-appproval",
+    component: LabApproval,
   },
    {
-    path: "/project/v2/:id",
-    name: "project-print-v2",
-    component: ProjectDiffView,
-  },
-  {
-    path: "/project/manage",
-    name: "Project Manage",
-    component: ManagePI,
-  },
-  {
-    path: "/project/manage-all",
-    name: "Project Manage-All",
-    component: ManagePISub,
-  },
-  {
-    path: "/project/approval/:id",
-    name: "manage-appproval",
-    component: ProjectApproval,
-  },
-  {
-    path: "/project/approvalall",
+    path: "/lab/approvalall",
     name: "manage-appproval-all",
-    component: ProjectApprovalList,
+    component: LabApprovalList,
   },
   {
-    path: "/project/admin",
-    name: "manage-admin",
-    component: PAdmin,
+    path: "/lab/manage-all",
+    name: "Lab Manage-All",
+    component: ManageLPSub,
   },
 ];
+
+// const routes = [
+//   // {
+//   //   path: "/",
+//   //   name: "Home",
+//   //   component: ManageIF,
+//   // },
+//   // {
+//   //   path: "/:msg",
+//   //   name: "Home-msg",
+//   //   component: ManageIF,
+//   // },
+//   // {
+//   //   path: "/form/new",
+//   //   name: "New",
+//   //   component: InitiativeForm,
+//   // },
+//   // {
+//   //   path: "/update/:id",
+//   //   name: "update",
+//   //   component: InitiativeForm,
+//   // },
+//   // {
+//   //   path: "/form/view/:id",
+//   //   name: "initiative-view",
+//   //   component: IFPrint,
+//   // },
+//   // {
+//   //   path: "/view/:id",
+//   //   name: "manage-view",
+//   //   component: OngoingPrint,
+//   // },
+//   // {
+//   //   path: "/manage/if-all",
+//   //   name: "Manage-Home",
+//   //   component: ManageIFSub,
+//   // },
+
+//   {
+//     path: "/project/new",
+//     name: "Project New",
+//     component: ProjectIForm,
+//   },
+//   {
+//     path: "/project/update/:id",
+//     name: "project-update",
+//     component: ProjectIForm,
+//   },
+//   // {
+//   //   path: "/project/clone/:id",
+//   //   name: "project-clone",
+//   //   component: ProjectIForm,
+//   // },
+//   {
+//     path: "/project/inupdate/:id",
+//     name: "project-inupdate",
+//     component: PFSuper,
+//   },
+//   {
+//     path: "/project/view/:id",
+//     name: "manage-view",
+//     component: PFPrint,
+//   },
+//   {
+//     path: "/project/print/:id",
+//     name: "project-print",
+//     component: PFPrintV1,
+//   },
+//    {
+//     path: "/project/v2/:id",
+//     name: "project-print-v2",
+//     component: ProjectDiffView,
+//   },
+//   {
+//     path: "/project/manage",
+//     name: "Project Manage",
+//     component: ManagePI,
+//   },
+//   {
+//     path: "/project/manage-all",
+//     name: "Project Manage-All",
+//     component: ManagePISub,
+//   },
+//   {
+//     path: "/project/approval/:id",
+//     name: "manage-appproval",
+//     component: ProjectApproval,
+//   },
+//   {
+//     path: "/project/approvalall",
+//     name: "manage-appproval-all",
+//     component: ProjectApprovalList,
+//   },
+//   {
+//     path: "/project/admin",
+//     name: "manage-admin",
+//     component: PAdmin,
+//   },
+// ];
 
 // const routes = [
 //   {
